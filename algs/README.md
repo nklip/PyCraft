@@ -122,7 +122,13 @@ binary-tree exercises.
 | Easy | [69. Sqrt(x)](https://leetcode.com/problems/sqrtx/description/) | [sqrt.py](easy/sqrt.py) | [Tests](tests/easy/test_sqrt.py) |
 | Easy | [977. Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/description/) | [squares_of_sorted_array.py](easy/squares_of_sorted_array.py) | [Tests](tests/easy/test_squares_of_sorted_array.py) |
 | Easy | [1876. Substrings of Size Three with Distinct Characters](https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters/description/) | [substrings_of_size_three_with_distinct_characters.py](easy/substrings_of_size_three_with_distinct_characters.py) | [Tests](tests/easy/test_substrings_of_size_three_with_distinct_characters.py) |
+| Easy | [228. Summary Ranges](https://leetcode.com/problems/summary-ranges/description/) | [summary_ranges.py](easy/summary_ranges.py) | [Tests](tests/easy/test_summary_ranges.py) |
+| Easy | [101. Symmetric Tree](https://leetcode.com/problems/symmetric-tree/description/) | [symmetric_tree.py](easy/symmetric_tree.py) | [Tests](tests/easy/test_symmetric_tree.py) |
 | Easy | [1. Two Sum](https://leetcode.com/problems/two-sum/description/) | [two_sum.py](easy/two_sum.py) | [Tests](tests/easy/test_two_sum.py) |
+| Easy | [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/description/) | [valid_anagram.py](easy/valid_anagram.py) | [Tests](tests/easy/test_valid_anagram.py) |
+| Easy | [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/description/) | [valid_palindrome.py](easy/valid_palindrome.py) | [Tests](tests/easy/test_valid_palindrome.py) |
+| Easy | [680. Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/description/) | [valid_palindrome_ii.py](easy/valid_palindrome_ii.py) | [Tests](tests/easy/test_valid_palindrome_ii.py) |
+| Easy | [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/description/) | [valid_parenthesis.py](easy/valid_parenthesis.py) | [Tests](tests/easy/test_valid_parenthesis.py) |
 | Medium | [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/description/) | [add_two_numbers.py](medium/add_two_numbers.py) | [Tests](tests/medium/test_two_numbers.py) |
 
 ## Requirements
