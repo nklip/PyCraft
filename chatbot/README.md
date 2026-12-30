@@ -585,6 +585,17 @@ text, and every failure that has to arrive as a message rather than a stack.
 replace the model call and the key check, so they behave the same on a machine
 with a real key in `.env` as on one without — and running them costs nothing.
 
+### Browser check after a jQuery upgrade
+
+The socket tests send messages directly, so they skip the browser's key handler.
+Start the application and open the chat widget with the browser console visible.
+
+1. Type a few spaces and press Enter. No message should appear.
+2. Replace the spaces with `echo: Browser` and press Enter. Expect one user
+   message and one reply saying `Hello from backend! Did you say 'Browser'?`.
+3. Drag the widget by its header and check that it moves. The console should
+   show no JavaScript errors throughout the check.
+
 ## Code style
 <sub>[Back to top](#chatbot)</sub>
 

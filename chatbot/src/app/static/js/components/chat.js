@@ -34,7 +34,7 @@ $(".userInput").on("keyup keypress", (e) => {
     const text = $(".userInput").val();
     // Shift+Enter inserts a newline; plain Enter sends.
     if (keyCode === 13 && !e.shiftKey) {
-        if (text === "" || $.trim(text) === "") {
+        if (text.trim() === "") {
             e.preventDefault();
             return false;
         }
